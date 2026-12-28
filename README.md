@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ifechukwu Nwokedi 👋
+# Hi, I'm Ifechukwu Nwokedi
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/typing-dark.svg"><img src="assets/cards/typing-light.svg" width="560" alt="Full-stack engineer in Lagos"></picture>
 
@@ -11,12 +11,12 @@
 
 </div>
 
-- 🔭 Building [Qademy](https://www.qademy.app), a learning platform for web, iPhone and Android
-- 💼 Software engineer at Mago Pro
-- 🏆 Won the Cavista Hackathon 2026 and the Curacel Hackathon 2025
-- 📦 Published [reqwall](https://www.npmjs.com/package/reqwall) and [llmix](https://www.npmjs.com/package/llmix) on npm
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/learning-dark.svg"><img src="assets/symbols/learning-light.svg" width="18" alt=""></picture>&nbsp; Building [Qademy](https://www.qademy.app), a learning platform for web, iPhone and Android<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/work-dark.svg"><img src="assets/symbols/work-light.svg" width="18" alt=""></picture>&nbsp; Software engineer at Mago Pro<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/award-dark.svg"><img src="assets/symbols/award-light.svg" width="18" alt=""></picture>&nbsp; Won the Cavista Hackathon 2026 and the Curacel Hackathon 2025<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/package-dark.svg"><img src="assets/symbols/package-light.svg" width="18" alt=""></picture>&nbsp; Published [reqwall](https://www.npmjs.com/package/reqwall) and [llmix](https://www.npmjs.com/package/llmix) on npm
 
-## 🛠️ Tech stack
+## Tech stack
 
 <table>
   <tr>
@@ -41,7 +41,7 @@
   </tr>
 </table>
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -54,14 +54,14 @@
 
 </div>
 
-## 🌍 Open-source contributions
+## Open-source contributions
 
 <!-- pull requests start -->
-- **[hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)** ⭐ 81.2k · 🟢 Open<br>[Keep at least one team owner when owners leave together #6972](https://github.com/hoppscotch/hoppscotch/pull/6972)
-- **[hibiken/asynq](https://github.com/hibiken/asynq)** ⭐ 13.9k · 🟢 Open<br>[Do not report a conflict for a task that was enqueued #1216](https://github.com/hibiken/asynq/pull/1216)
+- **[hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)** &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/star-dark.svg"><img src="assets/symbols/star-light.svg" width="16" alt=""></picture>&nbsp;81.2k &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/open-dark.svg"><img src="assets/symbols/open-light.svg" width="16" alt=""></picture>&nbsp;Open<br>[Keep at least one team owner when owners leave together #6972](https://github.com/hoppscotch/hoppscotch/pull/6972)
+- **[hibiken/asynq](https://github.com/hibiken/asynq)** &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/star-dark.svg"><img src="assets/symbols/star-light.svg" width="16" alt=""></picture>&nbsp;13.9k &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/open-dark.svg"><img src="assets/symbols/open-light.svg" width="16" alt=""></picture>&nbsp;Open<br>[Do not report a conflict for a task that was enqueued #1216](https://github.com/hibiken/asynq/pull/1216)
 <!-- pull requests end -->
 
-## 📌 Featured projects
+## Featured projects
 
 <div align="center">
 
