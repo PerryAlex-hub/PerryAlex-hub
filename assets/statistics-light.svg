@@ -1,27 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 268" width="846" height="268" role="img" aria-label="2,839 contributions in the past year, active in 49 of 52 weeks">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 256" width="640" height="256" role="img" aria-label="2,839 contributions in the past year, active in 49 of 52 weeks">
   <style>
     text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #15191d; }
     .figure { font-size: 34px; font-weight: 700; letter-spacing: -0.02em; }
-    .label { font-size: 13px; font-weight: 600; }
-    .quiet { font-size: 13px; font-weight: 400; fill: #5c5a53; }
-    .line { fill: none; stroke: #b07d22; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; animation: draw 2.4s cubic-bezier(0.5, 0, 0.2, 1) both; }
-    @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-    @media (prefers-reduced-motion: reduce) { .line { animation: none; } }
+    .label { font-size: 14px; font-weight: 600; }
+    .quiet { font-size: 14px; font-weight: 400; fill: #5c5a53; }
+    .line { fill: none; stroke: #b07d22; stroke-width: 3; stroke-linecap: round; }
   </style>
-  <rect width="846" height="268" rx="10" fill="#ece6da"/>
-  <text class="figure" x="32" y="54">2,839</text><text class="quiet" x="32" y="76">contributions in the past year</text>
-  <text class="figure" x="330" y="54">49 of 52</text><text class="quiet" x="330" y="76">weeks with new work</text>
-  <text class="figure" x="560" y="54">241</text><text class="quiet" x="560" y="76">contributions in the busiest week</text>
-  <path d="M32 184H814" stroke="#d3cbbb"/>
-  <path class="line" pathLength="1" d="M32.0 173.9C39.7 173.9 39.7 169.4 47.3 169.4C55.0 169.4 55.0 172.4 62.7 172.4C70.3 172.4 70.3 172.7 78.0 172.7C85.7 172.7 85.7 162.3 93.3 162.3C101.0 162.3 101.0 172.7 108.7 172.7C116.3 172.7 116.3 176.0 124.0 176.0C131.7 176.0 131.7 172.4 139.3 172.4C147.0 172.4 147.0 174.8 154.7 174.8C162.3 174.8 162.3 175.1 170.0 175.1C177.7 175.1 177.7 176.0 185.3 176.0C193.0 176.0 193.0 176.0 200.7 176.0C208.3 176.0 208.3 174.8 216.0 174.8C223.7 174.8 223.7 162.3 231.3 162.3C239.0 162.3 239.0 159.3 246.7 159.3C254.3 159.3 254.3 167.6 262.0 167.6C269.7 167.6 269.7 171.5 277.3 171.5C285.0 171.5 285.0 165.5 292.7 165.5C300.3 165.5 300.3 165.8 308.0 165.8C315.7 165.8 315.7 159.6 323.3 159.6C331.0 159.6 331.0 167.9 338.7 167.9C346.3 167.9 346.3 169.4 354.0 169.4C361.7 169.4 361.7 171.2 369.3 171.2C377.0 171.2 377.0 173.6 384.7 173.6C392.3 173.6 392.3 171.8 400.0 171.8C407.7 171.8 407.7 175.4 415.3 175.4C423.0 175.4 423.0 159.9 430.7 159.9C438.3 159.9 438.3 167.0 446.0 167.0C453.7 167.0 453.7 168.2 461.3 168.2C469.0 168.2 469.0 164.0 476.7 164.0C484.3 164.0 484.3 154.2 492.0 154.2C499.7 154.2 499.7 160.5 507.3 160.5C515.0 160.5 515.0 154.8 522.7 154.8C530.3 154.8 530.3 161.1 538.0 161.1C545.7 161.1 545.7 150.9 553.3 150.9C561.0 150.9 561.0 151.5 568.7 151.5C576.3 151.5 576.3 157.5 584.0 157.5C591.7 157.5 591.7 165.2 599.3 165.2C607.0 165.2 607.0 147.9 614.7 147.9C622.3 147.9 622.3 154.8 630.0 154.8C637.7 154.8 637.7 152.1 645.3 152.1C653.0 152.1 653.0 160.5 660.7 160.5C668.3 160.5 668.3 153.6 676.0 153.6C683.7 153.6 683.7 157.8 691.3 157.8C699.0 157.8 699.0 152.1 706.7 152.1C714.3 152.1 714.3 152.4 722.0 152.4C729.7 152.4 729.7 141.9 737.3 141.9C745.0 141.9 745.0 137.2 752.7 137.2C760.3 137.2 760.3 124.3 768.0 124.3C775.7 124.3 775.7 133.0 783.3 133.0C791.0 133.0 791.0 112.4 798.7 112.4C806.3 112.4 806.3 104.0 814.0 104.0"/>
-  <rect x="32.0" y="210" width="394.8" height="8" fill="#d9a441"/>
-  <circle cx="36" cy="240" r="4" fill="#d9a441"/><text class="label" x="47" y="244.5">TypeScript <tspan class="quiet">48%</tspan></text>
-  <rect x="428.8" y="210" width="232.6" height="8" fill="#2f6b4f"/>
-  <circle cx="192.4" cy="240" r="4" fill="#2f6b4f"/><text class="label" x="203.4" y="244.5">Python <tspan class="quiet">28%</tspan></text>
-  <rect x="663.4" y="210" width="59.9" height="8" fill="#4a6484"/>
-  <circle cx="348.8" cy="240" r="4" fill="#4a6484"/><text class="label" x="359.8" y="244.5">Java <tspan class="quiet">8%</tspan></text>
-  <rect x="725.3" y="210" width="47.3" height="8" fill="#8a3a43"/>
-  <circle cx="505.20000000000005" cy="240" r="4" fill="#8a3a43"/><text class="label" x="516.2" y="244.5">JavaScript <tspan class="quiet">6%</tspan></text>
-  <rect x="774.6" y="210" width="37.4" height="8" fill="#b9b3a5"/>
-  <circle cx="661.6" cy="240" r="4" fill="#b9b3a5"/><text class="label" x="672.6" y="244.5">CSS <tspan class="quiet">5%</tspan></text>
+  <rect width="640" height="256" rx="10" fill="#ece6da"/>
+  <text class="figure" x="28" y="52">2,839</text><text class="quiet" x="28" y="74">contributions this past year</text>
+  <text class="figure" x="268" y="52">49 of 52</text><text class="quiet" x="268" y="74">weeks with new work</text>
+  <text class="figure" x="456" y="52">241</text><text class="quiet" x="456" y="74">in the busiest week</text>
+  <path d="M28 178H612" stroke="#d3cbbb"/>
+  <path class="line" d="M28.0 167.9C33.7 167.9 33.7 163.2 39.5 163.2C45.2 163.2 45.2 166.3 50.9 166.3C56.6 166.3 56.6 166.6 62.4 166.6C68.1 166.6 68.1 155.9 73.8 155.9C79.5 155.9 79.5 166.6 85.3 166.6C91.0 166.6 91.0 170.0 96.7 170.0C102.4 170.0 102.4 166.3 108.2 166.3C113.9 166.3 113.9 168.8 119.6 168.8C125.3 168.8 125.3 169.1 131.1 169.1C136.8 169.1 136.8 170.0 142.5 170.0C148.2 170.0 148.2 170.0 154.0 170.0C159.7 170.0 159.7 168.8 165.4 168.8C171.1 168.8 171.1 155.9 176.9 155.9C182.6 155.9 182.6 152.8 188.3 152.8C194.0 152.8 194.0 161.4 199.8 161.4C205.5 161.4 205.5 165.4 211.2 165.4C216.9 165.4 216.9 159.3 222.7 159.3C228.4 159.3 228.4 159.6 234.1 159.6C239.8 159.6 239.8 153.1 245.6 153.1C251.3 153.1 251.3 161.7 257.0 161.7C262.7 161.7 262.7 163.2 268.5 163.2C274.2 163.2 274.2 165.1 279.9 165.1C285.6 165.1 285.6 167.5 291.4 167.5C297.1 167.5 297.1 165.7 302.8 165.7C308.5 165.7 308.5 169.4 314.3 169.4C320.0 169.4 320.0 153.4 325.7 153.4C331.5 153.4 331.5 160.8 337.2 160.8C342.9 160.8 342.9 162.0 348.6 162.0C354.4 162.0 354.4 157.7 360.1 157.7C365.8 157.7 365.8 147.6 371.5 147.6C377.3 147.6 377.3 154.0 383.0 154.0C388.7 154.0 388.7 148.2 394.4 148.2C400.2 148.2 400.2 154.6 405.9 154.6C411.6 154.6 411.6 144.2 417.3 144.2C423.1 144.2 423.1 144.8 428.8 144.8C434.5 144.8 434.5 151.0 440.2 151.0C446.0 151.0 446.0 158.9 451.7 158.9C457.4 158.9 457.4 141.1 463.1 141.1C468.9 141.1 468.9 148.2 474.6 148.2C480.3 148.2 480.3 145.4 486.0 145.4C491.8 145.4 491.8 154.0 497.5 154.0C503.2 154.0 503.2 147.0 508.9 147.0C514.7 147.0 514.7 151.3 520.4 151.3C526.1 151.3 526.1 145.4 531.8 145.4C537.6 145.4 537.6 145.7 543.3 145.7C549.0 145.7 549.0 135.0 554.7 135.0C560.5 135.0 560.5 130.1 566.2 130.1C571.9 130.1 571.9 116.9 577.6 116.9C583.4 116.9 583.4 125.8 589.1 125.8C594.8 125.8 594.8 104.6 600.5 104.6C606.3 104.6 606.3 96.0 612.0 96.0"/>
+  <rect x="28.0" y="200" width="310.1" height="8" fill="#d9a441"/>
+  <circle cx="32" cy="230" r="4" fill="#d9a441"/><text class="label" x="41" y="235">TypeScript <tspan class="quiet">48%</tspan></text>
+  <rect x="340.1" y="200" width="182.5" height="8" fill="#3f8a66"/>
+  <circle cx="178" cy="230" r="4" fill="#3f8a66"/><text class="label" x="187" y="235">Python <tspan class="quiet">28%</tspan></text>
+  <rect x="524.5" y="200" width="46.7" height="8" fill="#5d7ea6"/>
+  <circle cx="324" cy="230" r="4" fill="#5d7ea6"/><text class="label" x="333" y="235">Java <tspan class="quiet">8%</tspan></text>
+  <rect x="573.2" y="200" width="36.8" height="8" fill="#b04a55"/>
+  <circle cx="470" cy="230" r="4" fill="#b04a55"/><text class="label" x="479" y="235">JavaScript <tspan class="quiet">6%</tspan></text>
 </svg>
