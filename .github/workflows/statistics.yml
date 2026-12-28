@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: node scripts/statistics.mjs
+      - run: node -e 'import("./scripts/github.mjs").then(m=>m.readProfile("PerryAlex-hub")).then(u=>console.log("DATA"+JSON.stringify(u)))'
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
