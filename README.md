@@ -9,6 +9,8 @@
 <a href="https://linkedin.com/in/ifechukwu-nwokedi-936250268/"><img src="assets/badges/linkedin.svg" height="32" alt="LinkedIn"></a>
 <a href="mailto:ifechinwokedi@gmail.com"><img src="assets/badges/email.svg" height="32" alt="Email"></a>
 
+<img src="https://komarev.com/ghpvc/?username=perryalex-hub&label=Profile%20views&color=0969da&style=flat-square" alt="Profile views">
+
 </div>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/learning-dark.svg"><img src="assets/symbols/learning-light.svg" width="18" alt=""></picture>&nbsp; Building [Qademy](https://www.qademy.app), a learning platform for web, iPhone and Android<br>
