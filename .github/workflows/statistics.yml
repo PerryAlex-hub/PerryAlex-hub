@@ -2,7 +2,7 @@ name: Statistics
 
 on:
   schedule:
-    - cron: "17 4 * * 1"
+    - cron: "17 4 * * *"
   workflow_dispatch:
   push:
     paths: ["scripts/**", ".github/workflows/statistics.yml"]
@@ -15,12 +15,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: node -e 'import("./scripts/github.mjs").then(m=>m.readProfile("PerryAlex-hub")).then(u=>console.log("DATA"+JSON.stringify(u)))'
+      - run: node scripts/statistics.mjs
         env:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
-          git diff --quiet -- assets && exit 0
+          git diff --quiet -- assets README.md && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Refresh statistics" -- assets
+          git commit -m "Refresh statistics" -- assets README.md
           git push
