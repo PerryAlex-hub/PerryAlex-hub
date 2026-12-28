@@ -1,0 +1,14 @@
+name: Statistics
+on:
+  push:
+    paths: ["scripts/**", ".github/workflows/statistics.yml"]
+permissions:
+  contents: read
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: node -e 'import("./scripts/github.mjs").then(m=>m.readProfile("PerryAlex-hub")).then(u=>console.log("DATA"+JSON.stringify(u)))'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
