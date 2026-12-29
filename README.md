@@ -16,7 +16,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/learning-dark.svg"><img src="assets/symbols/learning-light.svg" width="18" alt=""></picture>&nbsp; Building [Qademy](https://www.qademy.app), a learning platform for web, iPhone and Android<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/work-dark.svg"><img src="assets/symbols/work-light.svg" width="18" alt=""></picture>&nbsp; Software engineer at Mago Pro<br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/award-dark.svg"><img src="assets/symbols/award-light.svg" width="18" alt=""></picture>&nbsp; Won the Cavista Hackathon 2026 and the Curacel Hackathon 2025<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/package-dark.svg"><img src="assets/symbols/package-light.svg" width="18" alt=""></picture>&nbsp; Published [reqwall](https://www.npmjs.com/package/reqwall) and [llmix](https://www.npmjs.com/package/llmix) on npm
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/package-dark.svg"><img src="assets/symbols/package-light.svg" width="18" alt=""></picture>&nbsp; Published [nosybox](https://www.npmjs.com/package/nosybox), [reqwall](https://www.npmjs.com/package/reqwall) and [llmix](https://www.npmjs.com/package/llmix) on npm
 
 ## Tech stack
 
