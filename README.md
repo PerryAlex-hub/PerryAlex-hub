@@ -59,7 +59,7 @@
 ## Open-source contributions
 
 <!-- pull requests start -->
-- **[hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)** &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/star-dark.svg"><img src="assets/symbols/star-light.svg" width="16" alt=""></picture>&nbsp;81.2k &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/open-dark.svg"><img src="assets/symbols/open-light.svg" width="16" alt=""></picture>&nbsp;Open<br>[Keep at least one team owner when owners leave together #6972](https://github.com/hoppscotch/hoppscotch/pull/6972)
+- **[hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch)** &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/star-dark.svg"><img src="assets/symbols/star-light.svg" width="16" alt=""></picture>&nbsp;81.3k &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/open-dark.svg"><img src="assets/symbols/open-light.svg" width="16" alt=""></picture>&nbsp;Open<br>[Keep at least one team owner when owners leave together #6972](https://github.com/hoppscotch/hoppscotch/pull/6972)
 - **[hibiken/asynq](https://github.com/hibiken/asynq)** &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/star-dark.svg"><img src="assets/symbols/star-light.svg" width="16" alt=""></picture>&nbsp;13.9k &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/symbols/open-dark.svg"><img src="assets/symbols/open-light.svg" width="16" alt=""></picture>&nbsp;Open<br>[Do not report a conflict for a task that was enqueued #1216](https://github.com/hibiken/asynq/pull/1216)
 <!-- pull requests end -->
 
