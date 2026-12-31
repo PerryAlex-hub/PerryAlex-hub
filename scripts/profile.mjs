@@ -1,5 +1,5 @@
 export const roles = [
-  "Full-stack engineer in Lagos",
+  "Full-stack engineer",
   "Web, mobile and desktop apps",
   "Real-time systems and databases",
   "Open-source contributor",

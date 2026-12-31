@@ -2,7 +2,7 @@
 
 # Hi, I'm Ifechukwu Nwokedi
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/typing-dark.svg"><img src="assets/cards/typing-light.svg" width="560" alt="Full-stack engineer in Lagos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/typing-dark.svg"><img src="assets/cards/typing-light.svg" width="560" alt="Full-stack engineer"></picture>
 
 <a href="https://ifechukwu-portfolio-tau.vercel.app"><img src="assets/badges/portfolio.svg" height="32" alt="Portfolio"></a>
 <a href="https://ifechukwu-portfolio-tau.vercel.app/resume"><img src="assets/badges/resume.svg" height="32" alt="Résumé"></a>
