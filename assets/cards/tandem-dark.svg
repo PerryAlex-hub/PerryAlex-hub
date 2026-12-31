@@ -16,5 +16,5 @@ text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', 
 <text class="quiet" x="24" y="84">and real test results.</text>
 <circle cx="30" cy="107" r="6" fill="#3178c6"/>
 <text class="small" x="43" y="111">TypeScript</text>
-<text class="quiet small end" x="386" y="111">Updated 6 days ago</text>
+<text class="quiet small end" x="386" y="111">Updated 7 days ago</text>
 </svg>
